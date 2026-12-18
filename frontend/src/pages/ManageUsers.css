@@ -1,0 +1,127 @@
+
+.manage-users-page {
+    padding: 24px;
+    color: #243247;
+}
+
+.manage-users-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 22px;
+}
+
+.manage-users-header h2 {
+    margin: 0 0 6px;
+    color: #17365d;
+    font-size: 24px;
+}
+
+.manage-users-header p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.manage-users-header button {
+    padding: 9px 18px;
+    border: 1px solid #17365d;
+    border-radius: 5px;
+    background: #17365d;
+    color: white;
+    cursor: pointer;
+}
+
+.manage-users-header button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.users-table-card {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.users-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.users-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.users-table th {
+    padding: 14px 16px;
+    background: #f1f5f9;
+    color: #334155;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.users-table td {
+    padding: 14px 16px;
+    border-top: 1px solid #e2e8f0;
+    color: #475569;
+    font-size: 14px;
+}
+
+.users-delete-button {
+    padding: 7px 13px;
+    border: 1px solid #dc2626;
+    border-radius: 5px;
+    background: #fff;
+    color: #dc2626;
+    cursor: pointer;
+}
+
+.users-delete-button:hover {
+    background: #fef2f2;
+}
+
+.users-delete-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.users-success,
+.users-error {
+    margin-bottom: 16px;
+    padding: 12px 15px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.users-success {
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    color: #047857;
+}
+
+.users-error {
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #b91c1c;
+}
+
+.users-info {
+    padding: 25px;
+    text-align: center;
+    color: #64748b;
+}
+
+@media (max-width: 650px) {
+    .manage-users-page {
+        padding: 15px;
+    }
+
+    .manage-users-header {
+        align-items: flex-start;
+    }
+}

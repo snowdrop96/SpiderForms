@@ -1,0 +1,18 @@
+.view-details-link {
+  display: inline-block;
+  padding: 8px 16px;
+  background-color: #31558f;
+  color: #ffffff;
+  text-decoration: none;
+  border: 1px solid #31558f;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.view-details-link:hover {
+  background-color: #263f78;
+  border-color: #263f78;
+  color: #ffffff;
+}

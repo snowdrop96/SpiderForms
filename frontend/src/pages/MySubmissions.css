@@ -1,0 +1,142 @@
+
+/* Submissions table */
+.dashboard-main table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  margin-top: 30px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.dashboard-main th,
+.dashboard-main td {
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.dashboard-main th {
+  background-color: #1e3a8a;
+  color: white;
+}
+
+.dashboard-main tbody tr:hover {
+  background-color: #f4f6fb;
+}
+
+.dashboard-main tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Status badges */
+.status-badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status-badge.pending {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.status-badge.approved {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.status-badge.correction {
+  background-color: #ffedd5;
+  color: #9a3412;
+}
+
+.status-badge.rejected {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.history-link {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.history-link:hover {
+  text-decoration: underline;
+}
+
+//
+.dashboard-main {
+  overflow-x: auto;
+}
+
+.dashboard-main table {
+  width: 100%;
+  min-width: 650px;
+  table-layout: auto;
+}
+
+.dashboard-main th,
+.dashboard-main td {
+  white-space: nowrap;
+}
+
+
+.submission-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.details-link,
+.history-link {
+  color: #31558f;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.details-link:hover,
+.history-link:hover {
+  text-decoration: underline;
+}
+
+
+.correction-link {
+  display: inline-block;
+  padding: 8px 13px;
+  background-color: #1e3a8a;
+  color: #ffffff !important;
+  border: 1px solid #1e3a8a;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.correction-link:hover {
+  background-color: #1e40af;
+  text-decoration: none;
+}
+
+.office-feedback {
+  margin-top: 12px;
+  padding: 12px;
+  background-color: #fff7ed;
+  border: 1px solid #fed7aa;
+  border-left: 4px solid #d97706;
+  border-radius: 4px;
+  color: #7c2d12;
+  font-size: 13px;
+}
+
+.office-feedback p {
+  margin: 6px 0 0;
+  line-height: 1.5;
+}

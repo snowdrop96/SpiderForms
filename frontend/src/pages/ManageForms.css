@@ -1,0 +1,127 @@
+
+.manage-forms-page {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.manage-forms-page h1 {
+  color: #1e3a8a;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.manage-forms-page > p {
+  color: #64748b;
+  font-size: 15px;
+  margin-bottom: 30px;
+}
+
+/* Table Container */
+.manage-forms-table {
+  width: 100%;
+  overflow-x: auto;
+  background-color: #ffffff;
+  padding: 20px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-sizing: border-box;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+/* Table */
+.manage-forms-table table {
+  width: 100%;
+  min-width: 700px;
+  border-collapse: collapse;
+}
+
+/* Table Header and Cells */
+.manage-forms-table th,
+.manage-forms-table td {
+  padding: 17px 16px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 14px;
+}
+
+/* Header */
+.manage-forms-table th {
+  background-color: #f0fdfa;
+  color: #115e59;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* Table Body */
+.manage-forms-table tbody td {
+  color: #475569;
+  line-height: 1.6;
+}
+
+.manage-forms-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.manage-forms-table tbody tr:hover {
+  background-color: #f8fafc;
+}
+
+/* Empty State */
+.empty-forms {
+  text-align: center !important;
+  color: #64748b !important;
+  padding: 40px 20px !important;
+  font-size: 15px !important;
+}
+
+/* View Submissions Button */
+.view-submissions-button {
+  display: inline-block;
+  padding: 9px 15px;
+  background-color: #173b70;
+  color: #ffffff;
+  border: 1px solid #173b70;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.view-submissions-button:hover {
+  background-color: #102b53;
+  transform: translateY(-1px);
+}
+
+.view-submissions-button:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 3px;
+}
+
+/* Loading and Error Messages */
+.manage-forms-table tbody td[colspan="4"] {
+  padding: 25px;
+}
+
+.manage-forms-table tbody td[colspan="4"]:not(.empty-forms) {
+  color: #475569;
+}
+
+/* Tablet and Mobile */
+@media (max-width: 768px) {
+  .manage-forms-page h1 {
+    font-size: 24px;
+  }
+
+  .manage-forms-table {
+    padding: 12px;
+  }
+
+  .manage-forms-table th,
+  .manage-forms-table td {
+    padding: 13px 12px;
+  }
+}

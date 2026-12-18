@@ -1,0 +1,157 @@
+
+.office-profile-page {
+  min-height: 100vh;
+  padding: 30px;
+  background: #f4f7fb;
+  color: #334155;
+}
+
+.office-profile-page h1 {
+  margin: 0 0 8px;
+  color: #17365d;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.office-profile-page > p {
+  margin-bottom: 28px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.office-profile-card,
+.office-password-card {
+  max-width: 850px;
+  margin-bottom: 25px;
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.office-profile-card {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.office-profile-card > div {
+  min-width: 0;
+}
+
+.office-profile-card strong {
+  display: block;
+  margin-bottom: 9px;
+  color: #17365d;
+  font-size: 14px;
+}
+
+.office-profile-card p {
+  margin: 0;
+  color: #475569;
+  font-size: 15px;
+}
+
+.office-profile-card input,
+.office-password-card input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 13px;
+  margin: 8px 0 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #334155;
+  font-size: 14px;
+  outline: none;
+}
+
+.office-profile-card input:focus,
+.office-password-card input:focus {
+  border-color: #0f766e;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.12);
+}
+
+.office-profile-page button {
+  padding: 10px 17px;
+  margin-top: 14px;
+  border: none;
+  border-radius: 6px;
+  background: #0f766e;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.office-profile-page button:hover:not(:disabled) {
+  background: #115e59;
+}
+
+.office-profile-page button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.office-profile-card form button + button {
+  margin-left: 10px;
+  background: #64748b;
+}
+
+.office-profile-card form button + button:hover {
+  background: #475569;
+}
+
+.office-password-card h2 {
+  margin: 0 0 8px;
+  color: #17365d;
+  font-size: 21px;
+}
+
+.office-password-card > p {
+  margin-bottom: 22px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.office-password-card form {
+  max-width: 500px;
+}
+
+.office-password-card form > div {
+  margin-bottom: 16px;
+}
+
+.office-password-card label {
+  display: block;
+  margin-bottom: 5px;
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.office-password-card input {
+  margin: 0;
+}
+
+@media (max-width: 650px) {
+  .office-profile-page {
+    padding: 18px;
+  }
+
+  .office-profile-page h1 {
+    font-size: 23px;
+  }
+
+  .office-profile-card {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding: 20px;
+  }
+
+  .office-password-card {
+    padding: 20px;
+  }
+}

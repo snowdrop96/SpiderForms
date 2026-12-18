@@ -1,0 +1,179 @@
+.create-form-page {
+  width: 100%;
+}
+
+.create-form-page h1 {
+  color: #115e59;
+  margin-bottom: 10px;
+}
+
+.create-form-page > p {
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.create-form-card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.create-form-card h2 {
+  color: #115e59;
+  font-size: 19px;
+  margin: 10px 0 20px;
+}
+
+.create-form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 22px;
+}
+
+.create-form-group label {
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 8px;
+}
+
+.create-form-group input,
+.create-form-group select,
+.create-form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 15px;
+  box-sizing: border-box;
+  font-family: inherit;
+  background-color: #ffffff;
+  color: #374151;
+}
+
+.create-form-group input::placeholder,
+.create-form-group textarea::placeholder {
+  color: #9ca3af;
+}
+
+/* Approval Route Configuration */
+
+.approval-office-list {
+  margin-top: 25px;
+}
+
+.approval-office-list h3 {
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.approval-office-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 16px;
+  margin-bottom: 12px;
+  background-color: #f0fdfa;
+  border: 1px solid #ccfbf1;
+  border-radius: 8px;
+}
+
+.approval-office-item span {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  color: #334155;
+}
+
+.approval-office-item button {
+  flex-shrink: 0;
+  width: auto;
+  margin: 0;
+  padding: 8px 14px;
+  background-color: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.approval-office-item button:hover {
+  background-color: #b91c1c;
+}
+
+.create-form-actions {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.create-form-actions button {
+  padding: 12px 30px;
+  background-color: #0f766e;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.create-form-actions button:hover {
+  background-color: #115e59;
+}
+
+.create-form-group input:focus,
+.create-form-group select:focus,
+.create-form-group textarea:focus {
+  outline: none;
+  border-color: #0f766e;
+}
+
+.create-form-group textarea {
+  resize: vertical;
+}
+
+@media (max-width: 600px) {
+  .create-form-card {
+    padding: 18px;
+  }
+}
+
+.added-field-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 12px;
+  margin-bottom: 10px;
+  background-color: #f0fdfa;
+  border: 1px solid #ccfbf1;
+  border-radius: 6px;
+}
+
+.added-field-item button {
+  background-color: #dc2626;
+  color: white;
+  border: none;
+  padding: 7px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.added-field-item button:hover {
+  background-color: #b91c1c;
+}
+
+.required-field-option {
+  margin-bottom: 20px;
+}
+
+.required-field-option label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.required-field-option input {
+  width: auto;
+}

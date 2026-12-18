@@ -1,0 +1,322 @@
+
+/* ===== Main History Page ===== */
+
+.history-page {
+  min-height: 100vh;
+  width: 100%;
+  padding: 30px 35px;
+  background: #f8fafc;
+  color: #334155;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.history-page h1 {
+  color: #1e3a8a;
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+
+.history-page > p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* ===== Back Link ===== */
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 22px;
+  color: #31558f;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+/* ===== Main Card ===== */
+
+.history-card {
+  background: #ffffff;
+  padding: 28px;
+  margin-top: 25px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+/* ===== Overall Status ===== */
+
+.history-overview {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 24px;
+  margin-bottom: 30px;
+  background: #f0fdfa;
+  border: 1px solid #d5e5e2;
+  border-radius: 10px;
+}
+
+.overview-label {
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.history-overview h2 {
+  color: #1e3a8a;
+  font-size: 21px;
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+
+.history-overview .timeline-date {
+  color: #64748b;
+  font-size: 13px;
+}
+
+/* ===== Section Heading ===== */
+
+.journey-heading {
+  color: #1e3a8a;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 28px 0;
+}
+
+/* ===== Timeline ===== */
+
+.timeline-item {
+  position: relative;
+  padding-left: 38px;
+  padding-bottom: 26px;
+}
+
+/* Connecting Line */
+
+.timeline-item:not(:last-child)::before {
+  content: '';
+  position: absolute;
+  left: 7px;
+  top: 16px;
+  bottom: 0;
+  width: 2px;
+  background: #d9e2ef;
+}
+
+/* Timeline Dot */
+
+.timeline-dot {
+  position: absolute;
+  left: 0;
+  top: 5px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #94a3b8;
+  border: 3px solid #e8edf5;
+  box-sizing: border-box;
+  z-index: 1;
+}
+
+.timeline-dot.approved,
+.timeline-dot.completed {
+  background: #16a34a;
+  border-color: #dcfce7;
+}
+
+.timeline-dot.pending,
+.timeline-dot.submitted {
+  background: #d99b16;
+  border-color: #fef3c7;
+}
+
+.timeline-dot.correction-required {
+  background: #ea841c;
+  border-color: #ffedd5;
+}
+
+.timeline-dot.rejected {
+  background: #dc3545;
+  border-color: #fee2e2;
+}
+
+.timeline-dot.resubmitted {
+  background: #2563eb;
+  border-color: #dbeafe;
+}
+
+/* ===== Timeline Content ===== */
+
+.timeline-content {
+  background: #ffffff;
+  padding: 20px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  transition: box-shadow 0.2s ease;
+}
+
+.timeline-content:hover {
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+}
+
+.timeline-content h3 {
+  color: #1e3a8a;
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0 0 9px;
+}
+
+.timeline-content h4 {
+  color: #334155;
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 10px;
+}
+
+.timeline-content p {
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 8px 0;
+}
+
+.timeline-date {
+  color: #64748b !important;
+  font-size: 13px !important;
+}
+
+/* ===== Feedback ===== */
+
+.timeline-feedback {
+  margin-top: 14px !important;
+  padding: 12px 15px;
+  background: #f8fafc;
+  border-left: 3px solid #31558f;
+  border-radius: 5px;
+  color: #475569;
+  line-height: 1.6;
+}
+
+/* ===== Status Badges ===== */
+
+.history-status {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  background: #eef2f7;
+  color: #475569;
+}
+
+.history-status.approved,
+.history-status.completed {
+  background: #e2f5e9;
+  color: #18743a;
+}
+
+.history-status.pending,
+.history-status.submitted {
+  background: #fff3cd;
+  color: #8a6500;
+}
+
+.history-status.correction-required {
+  background: #fff0df;
+  color: #a6530b;
+}
+
+.history-status.rejected {
+  background: #fde7e9;
+  color: #b42332;
+}
+
+.history-status.resubmitted {
+  background: #e5efff;
+  color: #2459a6;
+}
+
+/* ===== Empty State ===== */
+
+.no-history {
+  padding: 25px;
+  background: #f8fafc;
+  color: #64748b;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* ===== Error ===== */
+
+.error-message {
+  color: #b91c1c;
+  background: #fef2f2;
+  padding: 12px 15px;
+  border: 1px solid #fecaca;
+  border-radius: 6px;
+}
+
+/* ===== Responsive Design ===== */
+
+@media (max-width: 768px) {
+  .history-page {
+    padding: 20px;
+  }
+
+  .history-page h1 {
+    font-size: 24px;
+  }
+
+  .history-card {
+    padding: 18px;
+  }
+
+  .history-overview {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 18px;
+  }
+
+  .timeline-content {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .history-page {
+    padding: 15px;
+  }
+
+  .history-page h1 {
+    font-size: 22px;
+  }
+
+  .history-card {
+    padding: 14px;
+  }
+
+  .timeline-item {
+    padding-left: 30px;
+  }
+
+  .timeline-content {
+    padding: 14px;
+  }
+
+  .history-status {
+    white-space: normal;
+  }
+}

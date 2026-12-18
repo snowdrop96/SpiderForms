@@ -1,0 +1,116 @@
+
+/* ===== Form Details Page ===== */
+
+.form-details-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px;
+  background-color: #f5f7fb;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* Page Heading */
+
+.form-details-page h1 {
+  color: #263f78;
+  text-align: center;
+  font-size: 27px;
+  font-weight: 700;
+  margin: 10px 0 12px;
+}
+
+/* Form Description */
+
+.form-description {
+  text-align: center;
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+/* Form Information Card */
+
+.form-details-card {
+  background-color: #ffffff;
+  padding: 30px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  box-shadow: 0 2px 7px rgba(30, 50, 80, 0.04);
+}
+
+/* Section Headings */
+
+.form-details-card h2,
+.form-details-card h3 {
+  color: #263f78;
+  font-weight: 700;
+}
+
+.form-details-card h2 {
+  font-size: 21px;
+  padding-bottom: 13px;
+  border-bottom: 1px solid #e5eaf2;
+}
+
+.form-details-card h3 {
+  font-size: 17px;
+  margin-top: 24px;
+}
+
+/* Text and Lists */
+
+.form-details-card p,
+.form-details-card li {
+  color: #475569;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.form-details-card ul {
+  padding-left: 22px;
+}
+
+.form-details-card li {
+  margin-bottom: 8px;
+}
+
+/* Apply Button */
+
+.apply-button {
+  display: block;
+  width: fit-content;
+  margin: 28px auto 0;
+  padding: 10px 28px;
+  background-color: #31558f;
+  color: #ffffff;
+  text-decoration: none;
+  border: 1px solid #31558f;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.apply-button:hover {
+  background-color: #263f78;
+  border-color: #263f78;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+  .form-details-page {
+    padding: 18px 14px;
+  }
+
+  .form-details-page h1 {
+    font-size: 23px;
+  }
+
+  .form-details-card {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,149 @@
+
+.pending-submissions-page {
+  width: 100%;
+  box-sizing: border-box;
+  color: #334155;
+}
+
+/* Page heading */
+.pending-submissions-page h1 {
+  color: #1e3a8a;
+  font-size: 26px;
+  font-weight: 600;
+  margin: 0 0 8px;
+}
+
+.pending-submissions-page > p {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+/* Table card */
+.pending-table-container {
+  width: 100%;
+  overflow-x: auto;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Table */
+.pending-table-container table {
+  width: 100%;
+  min-width: 750px;
+  border-collapse: collapse;
+}
+
+/* Table headings and cells */
+.pending-table-container th,
+.pending-table-container td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 14px;
+}
+
+/* Header */
+.pending-table-container th {
+  background-color: #f1f5f9;
+  color: #1e3a8a;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Row hover */
+.pending-table-container tbody tr:hover {
+  background-color: #f8fafc;
+}
+
+/* Empty state */
+.empty-pending {
+  text-align: center !important;
+  color: #64748b;
+  padding: 35px !important;
+}
+
+/* Error */
+.pending-error {
+  color: #b91c1c;
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 5px;
+  padding: 10px 14px;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+/* Status badge */
+.pending-status-badge {
+  display: inline-block;
+  padding: 5px 10px;
+  background-color: #fff7ed;
+  color: #9a3412;
+  border: 1px solid #fed7aa;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Review link */
+.pending-submissions-page .view-details-link {
+  display: inline-block;
+  color: #1d4ed8;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.pending-submissions-page .view-details-link:hover {
+  color: #1e40af;
+  text-decoration: underline;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .pending-submissions-page h1 {
+    font-size: 22px;
+  }
+
+  .pending-table-container {
+    padding: 12px;
+  }
+
+  .pending-table-container th,
+  .pending-table-container td {
+    padding: 12px;
+  }
+}
+
+
+/* Review button */
+.pending-review-button {
+  display: inline-block;
+  padding: 9px 20px;
+  background-color: #1e3a8a;
+  color: #ffffff !important;
+  border: 1px solid #1e3a8a;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.pending-review-button:hover {
+  background-color: #1e40af;
+  color: #ffffff !important;
+  text-decoration: none;
+}
+
+.pending-review-button:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 2px;
+}

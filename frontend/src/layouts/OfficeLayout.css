@@ -1,0 +1,182 @@
+
+/* ===== Main Office Layout ===== */
+
+.office-layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f8fafc;
+}
+
+/* ===== Office Sidebar ===== */
+
+.office-sidebar {
+  width: 250px;
+  min-height: 100vh;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  flex-shrink: 0;
+  background-color: #115e59;
+  color: #ffffff;
+  padding: 28px 16px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+/* ===== Logo ===== */
+
+.office-logo {
+  text-align: center;
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin: 0 0 42px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+/* ===== Navigation ===== */
+
+.office-sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.office-nav-item {
+  display: block;
+  width: 100%;
+  padding: 13px 15px;
+  box-sizing: border-box;
+  color: #e6fffb;
+  background: transparent;
+  border: none;
+  border-radius: 7px;
+  text-decoration: none;
+  text-align: left;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Hover */
+
+.office-nav-item:hover {
+  background-color: #134e4a;
+  color: #ffffff;
+}
+
+/* Active Navigation */
+
+.office-nav-item.active {
+  background-color: #0f766e;
+  color: #ffffff;
+  font-weight: 700;
+  box-shadow: inset 3px 0 0 #99f6e4;
+}
+
+/* Keyboard Focus */
+
+.office-nav-item:focus-visible {
+  outline: 2px solid #99f6e4;
+  outline-offset: 3px;
+}
+
+/* ===== Logout ===== */
+
+.office-sidebar-bottom {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.office-sidebar-bottom .office-nav-item {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.08);
+  font-weight: 600;
+}
+
+.office-sidebar-bottom .office-nav-item:hover {
+  background-color: #991b1b;
+}
+
+/* ===== Main Content ===== */
+
+.office-main {
+  flex: 1;
+  min-width: 0;
+  min-height: 100vh;
+  padding: 35px;
+  background-color: #f0fdfa;
+  box-sizing: border-box;
+}
+
+/* ===== Tablet ===== */
+
+@media (max-width: 900px) {
+  .office-sidebar {
+    width: 220px;
+    padding: 24px 12px;
+  }
+
+  .office-main {
+    padding: 25px;
+  }
+}
+
+/* ===== Mobile Navigation ===== */
+
+@media (max-width: 650px) {
+  .office-layout {
+    flex-direction: column;
+  }
+
+  .office-sidebar {
+    width: 100%;
+    height: auto;
+    min-height: auto;
+    position: relative;
+    padding: 15px;
+  }
+
+  .office-logo {
+    font-size: 21px;
+    margin-bottom: 15px;
+    padding-bottom: 12px;
+  }
+
+  .office-sidebar-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+
+  .office-nav-item {
+    width: auto;
+    flex: 1 1 auto;
+    padding: 10px 12px;
+    text-align: center;
+    font-size: 13px;
+  }
+
+  .office-nav-item.active {
+    box-shadow: inset 0 -3px 0 #99f6e4;
+  }
+
+  .office-sidebar-bottom {
+    margin-top: 12px;
+    padding-top: 12px;
+  }
+
+  .office-sidebar-bottom .office-nav-item {
+    width: 100%;
+  }
+
+  .office-main {
+    min-height: auto;
+    padding: 20px 15px;
+  }
+}
